@@ -5,14 +5,17 @@
 @tailwind utilities;
 
 :root {
-  color: #20332f;
-  background: #e7f1ec;
+  color: #ffffff;
+  background: #126252;
 }
 
 body {
   margin: 0;
   font-family: Manrope, sans-serif;
-  background: linear-gradient(180deg, #e7f1ec 0%, #e1ece6 55%, #ece3d2 100%);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(210, 176, 106, 0.16) 0, transparent 36%),
+    radial-gradient(circle at 85% 90%, rgba(255, 255, 255, 0.08) 0, transparent 34%),
+    #126252;
   min-height: 100vh;
 }
 

@@ -21,11 +21,11 @@ function App() {
   };
 
   return (
-    <div className="text-encre">
-      <header className="sticky top-0 z-50 border-b border-terre/45 bg-sable/95 backdrop-blur">
+    <div className="text-creme">
+      <header className="sticky top-0 z-50 border-b border-terre/45 bg-mousse/75 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-8">
           <div>
-            <p className="font-titre text-2xl font-bold text-mousse">{siteContent.nom}</p>
+            <p className="font-titre text-2xl font-bold text-creme">{siteContent.nom}</p>
             <p className="text-xs uppercase tracking-[0.24em] text-terre">{siteContent.accroche}</p>
           </div>
           <a
@@ -39,7 +39,7 @@ function App() {
 
       <main>
         <section className="mx-auto max-w-6xl px-4 py-10 md:px-8 md:py-14">
-          <div className="grid gap-6 rounded-3xl border border-terre/40 bg-sable p-6 shadow-warm md:grid-cols-[1.2fr_0.9fr] md:p-10">
+          <div className="rounded-3xl border border-terre/55 bg-creme/92 p-6 shadow-warm backdrop-blur-sm md:p-10">
             <div className="border-l-4 border-terre pl-5">
               <p className="mb-4 inline-block rounded-full bg-sable px-4 py-1 text-xs uppercase tracking-[0.24em] text-terre">
                 Collection La rOnde
@@ -59,29 +59,17 @@ function App() {
                 </a>
                 <a
                   href="#contact"
-                  className="rounded-full border border-mousse/30 bg-sable px-5 py-2 text-sm font-semibold text-mousse transition hover:bg-mousse/5"
+                  className="rounded-full border border-terre/50 bg-creme/85 px-5 py-2 text-sm font-semibold text-mousse transition hover:bg-sable"
                 >
                   Demander un devis
                 </a>
-              </div>
-            </div>
-            <div className="relative overflow-hidden rounded-2xl border border-terre/40 bg-sable p-3">
-              <div className="absolute left-3 top-3 h-12 w-1 rounded-full bg-terre" />
-              <img
-                src={toAssetUrl(products[0].photos[0])}
-                alt={products[0].nom}
-                className="h-full min-h-72 w-full rounded-xl object-cover"
-              />
-              <div className="absolute bottom-7 left-7 rounded-xl border border-terre/45 bg-sable/95 px-4 py-3">
-                <p className="font-titre text-lg text-nuit">{products[0].nom}</p>
-                <p className="text-xs uppercase tracking-[0.2em] text-terre">Fait main pres de Rennes</p>
               </div>
             </div>
           </div>
         </section>
 
         <section id="creations" className="mx-auto max-w-6xl px-4 py-8 md:px-8">
-          <h2 className="mb-6 flex items-center gap-3 font-titre text-3xl text-mousse md:text-4xl">
+          <h2 className="mb-6 flex items-center gap-3 font-titre text-3xl text-creme md:text-4xl">
             <span className="h-7 w-1 rounded-full bg-terre" />
             Mes creations
           </h2>
@@ -91,7 +79,7 @@ function App() {
                 type="button"
                 key={product.id}
                 onClick={() => switchProduct(product.id)}
-                className={`group overflow-hidden rounded-2xl border bg-sable text-left shadow-warm transition ${
+                className={`group overflow-hidden rounded-2xl border bg-sable/95 text-left shadow-warm transition ${
                   selected.id === product.id
                     ? "border-terre"
                     : "border-terre/35 hover:border-terre"
@@ -112,7 +100,7 @@ function App() {
 
         <section id="fiche-produit" className="mx-auto max-w-6xl px-4 py-10 md:px-8">
           <div className="grid gap-8 lg:grid-cols-[1.15fr_1fr]">
-            <article className="overflow-hidden rounded-3xl border border-terre/35 bg-sable shadow-warm">
+            <article className="overflow-hidden rounded-3xl border border-terre/40 bg-sable/95 shadow-warm">
               <img
                 src={toAssetUrl(selected.photos[imageIndex])}
                 alt={`${selected.nom} - visuel ${imageIndex + 1}`}
@@ -141,7 +129,7 @@ function App() {
               ) : null}
             </article>
 
-            <aside className="space-y-4 rounded-3xl border border-terre/35 bg-sable p-6 shadow-warm md:p-8">
+            <aside className="space-y-4 rounded-3xl border border-terre/40 bg-sable/95 p-6 shadow-warm md:p-8">
               <h2 className="font-titre text-3xl text-nuit">{selected.nom}</h2>
               {selected.description.map((line) => (
                 <p key={line} className="text-base/relaxed text-nuit/90">
@@ -181,7 +169,7 @@ function App() {
         </section>
 
         <section className="mx-auto grid max-w-6xl gap-6 px-4 pb-8 md:grid-cols-[1fr_1.2fr] md:px-8">
-          <article className="overflow-hidden rounded-2xl border border-terre/40 bg-sable shadow-warm">
+          <article className="overflow-hidden rounded-2xl border border-terre/40 bg-sable/95 shadow-warm">
             <img src={toAssetUrl(selected.avant)} alt={`${selected.nom} avant transformation`} className="h-72 w-full object-cover" />
             <div className="p-5">
               <p className="text-xs uppercase tracking-[0.25em] text-terre">Avant transformation</p>
@@ -189,7 +177,7 @@ function App() {
             </div>
           </article>
 
-          <article id="contact" className="rounded-2xl border border-terre/35 bg-sable p-6 shadow-warm md:p-8">
+          <article id="contact" className="rounded-2xl border border-terre/40 bg-sable/95 p-6 shadow-warm md:p-8">
             <h2 className="font-titre text-3xl text-mousse">{siteContent.contact.titre}</h2>
             <p className="mt-4 text-nuit/85">{siteContent.contact.intro}</p>
             <div className="mt-5 space-y-2">
@@ -213,10 +201,10 @@ function App() {
         </section>
       </main>
 
-      <footer className="mt-8 border-t border-terre/40 bg-sable">
+      <footer className="mt-8 border-t border-terre/40 bg-mousse/85">
         <div className="mx-auto max-w-6xl px-4 py-7 md:px-8">
-          <h2 className="font-titre text-2xl text-mousse">Mentions legales</h2>
-          <ul className="mt-4 grid gap-2 text-sm text-nuit/75 md:grid-cols-2">
+          <h2 className="font-titre text-2xl text-terre">Mentions legales</h2>
+          <ul className="mt-4 grid gap-2 text-sm text-creme/90 md:grid-cols-2">
             {siteContent.legal.map((line) => (
               <li key={line}>{line}</li>
             ))}
