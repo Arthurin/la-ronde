@@ -4,11 +4,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        sable: "#efe9df",
-        terre: "#b77945",
-        mousse: "#42523f",
-        nuit: "#172018",
-        creme: "#fffdf7"
+        sable: "#f3efe7",
+        terre: "#b89443",
+        mousse: "#1f3b3d",
+        nuit: "#0f1718",
+        creme: "#fffdf9",
+        brun: "#3d2a1f",
+        encre: "#1a1a1a"
       },
       fontFamily: {
         titre: ["Fraunces", "serif"],
