@@ -39,14 +39,11 @@ function App() {
 
       <main>
         <section className="mx-auto max-w-6xl px-4 py-10 md:px-8 md:py-14">
-          <div className="rounded-3xl border border-terre/55 bg-creme/92 p-6 shadow-warm backdrop-blur-sm md:p-10">
+          <div className="rounded-3xl border border-terre/55 bg-mousse/85 p-6 shadow-warm backdrop-blur-sm md:p-10">
             <div className="border-l-4 border-terre pl-5">
-              <p className="mb-4 inline-block rounded-full bg-sable px-4 py-1 text-xs uppercase tracking-[0.24em] text-terre">
-                Collection La rOnde
-              </p>
-              <h1 className="font-titre text-4xl leading-tight text-nuit md:text-6xl">{siteContent.accroche}</h1>
+              <h1 className="font-titre text-4xl leading-tight text-creme md:text-6xl">{siteContent.accroche}</h1>
               {siteContent.accueil.map((line) => (
-                <p key={line} className="mt-5 max-w-3xl text-base/relaxed text-nuit/85 md:text-lg">
+                <p key={line} className="mt-5 max-w-3xl text-base/relaxed text-creme/90 md:text-lg">
                   {line}
                 </p>
               ))}
@@ -79,7 +76,7 @@ function App() {
                 type="button"
                 key={product.id}
                 onClick={() => switchProduct(product.id)}
-                className={`group overflow-hidden rounded-2xl border bg-sable/95 text-left shadow-warm transition ${
+                className={`group overflow-hidden rounded-2xl border bg-[rgb(18_98_82_/_0.85)] text-left shadow-warm transition ${
                   selected.id === product.id
                     ? "border-terre"
                     : "border-terre/35 hover:border-terre"
@@ -87,9 +84,9 @@ function App() {
               >
                 <img src={toAssetUrl(product.photos[0])} alt={product.nom} className="h-52 w-full object-cover" />
                 <div className="p-4">
-                  <h3 className="font-titre text-xl text-nuit">{product.nom}</h3>
-                  <p className="mt-2 text-sm text-nuit/75">{product.description[0]}</p>
-                  <span className="mt-4 inline-block text-xs uppercase tracking-[0.2em] text-terre group-hover:text-mousse">
+                  <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
+                  <p className="mt-2 text-sm text-creme/85">{product.description[0]}</p>
+                  <span className="mt-4 inline-block text-xs uppercase tracking-[0.2em] text-terre group-hover:text-creme">
                     Voir la fiche
                   </span>
                 </div>
