@@ -6,13 +6,13 @@
 
 :root {
   color: #20332f;
-  background: #f6fbf9;
+  background: #e7f1ec;
 }
 
 body {
   margin: 0;
   font-family: Manrope, sans-serif;
-  background: #f6fbf9;
+  background: linear-gradient(180deg, #e7f1ec 0%, #e1ece6 55%, #ece3d2 100%);
   min-height: 100vh;
 }
 
