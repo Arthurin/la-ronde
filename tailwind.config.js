@@ -4,19 +4,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        sable: "#efe9df",
-        terre: "#b89443",
-        mousse: "#1f3b3d",
-        nuit: "#0f1718",
-        creme: "#fffdf9",
-        encre: "#1a1a1a"
+        sable: "#f1f7f4",
+        terre: "#d2b06a",
+        mousse: "#126252",
+        nuit: "#1f3b35",
+        creme: "#ffffff",
+        encre: "#20332f"
       },
       fontFamily: {
         titre: ["Fraunces", "serif"],
         texte: ["Manrope", "sans-serif"]
       },
       boxShadow: {
-        warm: "0 24px 45px -24px rgba(27, 18, 12, 0.55)"
+        warm: "0 18px 34px -22px rgba(18, 98, 82, 0.35)"
       }
     }
   },
