@@ -4,12 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        sable: "#f7f3ea",
-        terre: "#c6a15b",
-        mousse: "#24322d",
-        nuit: "#141414",
+        sable: "#efe9df",
+        terre: "#b89443",
+        mousse: "#1f3b3d",
+        nuit: "#0f1718",
         creme: "#fffdf9",
-        brun: "#4b3328",
         encre: "#1a1a1a"
       },
       fontFamily: {
