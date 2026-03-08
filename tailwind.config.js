@@ -5,7 +5,7 @@ export default {
     extend: {
       colors: {
         sable: "#f1f7f4",
-        terre: "#d2b06a",
+        terre: "#f2c94c",
         mousse: "#126252",
         nuit: "#1f3b35",
         creme: "#ffffff",

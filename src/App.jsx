@@ -30,7 +30,7 @@ function App() {
           </div>
           <a
             href="#contact"
-            className="rounded-full border border-terre/50 bg-terre px-5 py-2 text-sm font-semibold text-encre transition hover:bg-[#c4a35e]"
+            className="rounded-full border border-terre/50 bg-terre px-5 py-2 text-sm font-semibold text-encre transition hover:bg-[#ffd96a]"
           >
             Contacter
           </a>
@@ -50,7 +50,7 @@ function App() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href="#creations"
-                  className="rounded-full border border-terre/50 bg-terre px-5 py-2 text-sm font-semibold text-encre transition hover:bg-[#c4a35e]"
+                  className="rounded-full border border-terre/50 bg-terre px-5 py-2 text-sm font-semibold text-encre transition hover:bg-[#ffd96a]"
                 >
                   Decouvrir les creations
                 </a>
