@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        sable: "#f1f7f4",
+        sable: "#f3ead2",
         terre: "#ffcc33",
         mousse: "#126252",
         nuit: "#1f3b35",

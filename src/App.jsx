@@ -56,7 +56,7 @@ function App() {
                 </a>
                 <a
                   href="#contact"
-                  className="rounded-full border border-terre/50 bg-creme/85 px-5 py-2 text-sm font-semibold text-mousse transition hover:bg-sable"
+                  className="rounded-full border border-terre/50 bg-sable px-5 py-2 text-sm font-semibold text-mousse transition hover:bg-[#e8dcbe]"
                 >
                   Demander un devis
                 </a>
