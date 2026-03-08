@@ -4,12 +4,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        sable: "#f3efe7",
-        terre: "#b89443",
-        mousse: "#1f3b3d",
-        nuit: "#0f1718",
+        sable: "#f7f3ea",
+        terre: "#c6a15b",
+        mousse: "#24322d",
+        nuit: "#141414",
         creme: "#fffdf9",
-        brun: "#3d2a1f",
+        brun: "#4b3328",
         encre: "#1a1a1a"
       },
       fontFamily: {
@@ -17,7 +17,7 @@ export default {
         texte: ["Manrope", "sans-serif"]
       },
       boxShadow: {
-        warm: "0 18px 35px -20px rgba(40, 24, 9, 0.55)"
+        warm: "0 24px 45px -24px rgba(27, 18, 12, 0.55)"
       }
     }
   },
