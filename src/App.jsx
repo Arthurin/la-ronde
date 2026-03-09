@@ -66,7 +66,7 @@ function App() {
         <section id="creations" className="mx-auto max-w-6xl px-4 py-8 md:px-8">
           <h2 className="mb-6 flex items-center gap-3 font-titre text-3xl text-creme md:text-4xl">
             <span className="h-7 w-1 rounded-full bg-terre" />
-            Mes creations
+            Mes créations
           </h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
@@ -134,7 +134,7 @@ function App() {
                   >
                     <img
                       src={toAssetUrl(selected.photos[selected.photos.length - 1])}
-                      alt={`${selected.nom} miniature video`}
+                      alt={`${selected.nom} miniature vidéo`}
                       className="h-20 w-full object-cover"
                     />
                     <span className="absolute inset-0 flex items-center justify-center bg-nuit/35 text-[10px] font-bold uppercase tracking-[0.2em] text-creme">
@@ -153,7 +153,7 @@ function App() {
                 </p>
               ))}
 
-              <h3 className="pt-2 font-titre text-2xl text-mousse">Du bois recycle</h3>
+              <h3 className="pt-2 font-titre text-2xl text-mousse">Du bois recyclé</h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.bois.map((line) => (
                   <li key={line}>• {line}</li>
@@ -162,7 +162,7 @@ function App() {
             </aside>
 
             <aside className="space-y-4 rounded-3xl border border-terre/40 bg-sable/95 p-6 shadow-warm md:p-8">
-              <h3 className="font-titre text-2xl text-mousse">Une seconde vie pour les pietements</h3>
+              <h3 className="font-titre text-2xl text-mousse">Une seconde vie pour les piétements</h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.pietement.map((line) => (
                   <li key={line}>• {line}</li>
@@ -234,7 +234,7 @@ function App() {
 
       <footer className="mt-8 border-t border-terre/40 bg-mousse/85">
         <div className="mx-auto max-w-6xl px-4 py-7 md:px-8">
-          <h2 className="font-titre text-2xl text-terre">Mentions legales</h2>
+          <h2 className="font-titre text-2xl text-terre">Mentions légales</h2>
           <ul className="mt-4 grid gap-2 text-sm text-creme/90 md:grid-cols-2">
             {siteContent.legal.map((line) => (
               <li key={line}>{line}</li>

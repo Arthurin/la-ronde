@@ -17,7 +17,7 @@ export const siteContent = {
     role: "Menuisière Créatrice",
     bio: [
       "Diplômée du CAP menuisier-fabricant en 2017.",
-      "Atelier situé à Brie, près de Rennes (35). Visites sur rdv uniquement."
+      "Atelier situé à Brie, près de Rennes (35). Visites sur rendez-vous uniquement."
     ]
   },
   legal: [
@@ -198,7 +198,7 @@ export const products = [
     ],
     tarifs: [
       "Tarifs TTC :",
-      "A l'unité : 65€*",
+      "À l'unité : 65€*",
       "La paire : 120€*",
       "Tarif dégressif au-delà de 10 unités.",
       "* Hors livraison."
@@ -240,7 +240,7 @@ export const products = [
     ],
     tarifs: [
       "Tarifs TTC :",
-      "A l'unité : 40€*",
+      "À l'unité : 40€*",
       "La paire : 70€*",
       "Tarif dégressif au-delà de 10 unités.",
       "Assise seule à visser sur votre propre tabouret en Formica ou en Skai : 25€*",
