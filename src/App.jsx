@@ -263,13 +263,15 @@ function App() {
               </ul>
             </aside>
 
-            <article className="overflow-hidden rounded-3xl border border-terre/40 bg-sable/95 shadow-warm">
-              <img
-                src={toAssetUrl(selected.avant)}
-                alt={`${selected.nom} avant transformation`}
-                className="h-72 w-full object-cover"
-              />
-              <div className="p-5">
+            <article className="flex min-h-[560px] flex-col items-center justify-center gap-6 rounded-3xl p-4">
+              <div className="flex aspect-square w-full max-w-[450px] items-center justify-center overflow-hidden rounded-2xl border border-terre/35 bg-creme/10">
+                <img
+                  src={toAssetUrl(selected.avant)}
+                  alt={`${selected.nom} avant transformation`}
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <div className="w-full max-w-[450px] rounded-2xl border border-terre/45 bg-sable/95 p-5 shadow-warm">
                 <p className="text-xs uppercase tracking-[0.25em] text-terre">Avant transformation</p>
                 <p className="mt-3 text-sm/relaxed text-nuit/85">{selected.surMesure}</p>
               </div>
