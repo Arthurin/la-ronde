@@ -9,7 +9,7 @@ function App() {
 
   const selected = useMemo(
     () => products.find((p) => p.id === selectedId) ?? products[0],
-    [selectedId]
+    [selectedId],
   );
 
   const switchProduct = (id) => {
@@ -25,8 +25,12 @@ function App() {
       <header className="sticky top-0 z-50 border-b border-terre/45 bg-mousse/75 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-8">
           <div>
-            <p className="font-titre text-2xl font-bold text-creme">{siteContent.nom}</p>
-            <p className="text-xs uppercase tracking-[0.24em] text-terre">{siteContent.accroche}</p>
+            <p className="font-titre text-2xl font-bold text-creme">
+              {siteContent.nom}
+            </p>
+            <p className="text-xs uppercase tracking-[0.24em] text-terre">
+              {siteContent.accroche}
+            </p>
           </div>
           <a
             href="#contact"
@@ -41,24 +45,25 @@ function App() {
         <section className="mx-auto max-w-6xl px-4 py-10 md:px-8 md:py-14">
           <div className="rounded-3xl border border-terre/55 bg-mousse/85 p-6 shadow-warm backdrop-blur-sm md:p-10">
             <div className="border-l-4 border-terre pl-5">
-              <h1 className="font-titre text-4xl leading-tight text-creme md:text-6xl">{siteContent.accroche}</h1>
+              <h1 className="font-titre text-4xl leading-tight text-creme md:text-6xl">
+                {siteContent.accroche}
+              </h1>
               {siteContent.accueil.map((line) => (
-                <p key={line} className="mt-5 max-w-3xl text-base/relaxed text-creme/90 md:text-lg">
+                <p
+                  key={line}
+                  className="mt-5 max-w-3xl text-base/relaxed text-creme/90 md:text-lg"
+                >
                   {line}
                 </p>
               ))}
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href="#creations"
-                  className="rounded-full border border-terre/50 bg-terre px-5 py-2 text-sm font-semibold text-encre transition hover:bg-[#ffe27a]"
+                  className="inline-flex items-center gap-2 rounded-full border border-terre/50 bg-terre px-5 py-2 text-sm font-semibold text-encre transition hover:bg-[#ffe27a]"
                 >
-                  Decouvrir les creations
-                </a>
-                <a
-                  href="#contact"
-                  className="rounded-full border border-terre/50 bg-sable px-5 py-2 text-sm font-semibold text-mousse transition hover:bg-[#e8dcbe]"
-                >
-                  Demander un devis
+                  <span aria-hidden="true">↓</span>
+                  Découvrir mes créations
+                  <span aria-hidden="true">↓</span>
                 </a>
               </div>
             </div>
@@ -82,10 +87,18 @@ function App() {
                     : "border-terre/35 hover:border-terre"
                 }`}
               >
-                <img src={toAssetUrl(product.photos[0])} alt={product.nom} className="h-52 w-full object-cover" />
+                <img
+                  src={toAssetUrl(product.photos[0])}
+                  alt={product.nom}
+                  className="h-52 w-full object-cover"
+                />
                 <div className="p-4">
-                  <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
-                  <p className="mt-2 text-sm text-creme/85">{product.description[0]}</p>
+                  <h3 className="font-titre text-xl text-creme">
+                    {product.nom}
+                  </h3>
+                  <p className="mt-2 text-sm text-creme/85">
+                    {product.description[0]}
+                  </p>
                   <span className="mt-4 inline-block text-xs uppercase tracking-[0.2em] text-terre group-hover:text-creme">
                     Voir la fiche
                   </span>
@@ -95,7 +108,10 @@ function App() {
           </div>
         </section>
 
-        <section id="fiche-produit" className="mx-auto max-w-6xl px-4 py-10 md:px-8">
+        <section
+          id="fiche-produit"
+          className="mx-auto max-w-6xl px-4 py-10 md:px-8"
+        >
           <div className="grid gap-8 lg:grid-cols-[1.15fr_1fr]">
             <article className="overflow-hidden rounded-3xl border border-terre/40 bg-sable/95 shadow-warm">
               <img
@@ -113,13 +129,20 @@ function App() {
                       idx === imageIndex ? "border-terre" : "border-terre/30"
                     }`}
                   >
-                    <img src={toAssetUrl(image)} alt={`${selected.nom} miniature ${idx + 1}`} className="h-20 w-full object-cover" />
+                    <img
+                      src={toAssetUrl(image)}
+                      alt={`${selected.nom} miniature ${idx + 1}`}
+                      className="h-20 w-full object-cover"
+                    />
                   </button>
                 ))}
               </div>
               {selected.video ? (
                 <div className="p-4 pt-0">
-                  <video controls className="w-full rounded-xl border border-terre/30">
+                  <video
+                    controls
+                    className="w-full rounded-xl border border-terre/30"
+                  >
                     <source src={toAssetUrl(selected.video)} type="video/mp4" />
                   </video>
                 </div>
@@ -134,21 +157,27 @@ function App() {
                 </p>
               ))}
 
-              <h3 className="pt-2 font-titre text-2xl text-mousse">Du bois recycle</h3>
+              <h3 className="pt-2 font-titre text-2xl text-mousse">
+                Du bois recycle
+              </h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.bois.map((line) => (
                   <li key={line}>• {line}</li>
                 ))}
               </ul>
 
-              <h3 className="pt-2 font-titre text-2xl text-mousse">Une seconde vie pour les pietements</h3>
+              <h3 className="pt-2 font-titre text-2xl text-mousse">
+                Une seconde vie pour les pietements
+              </h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.pietement.map((line) => (
                   <li key={line}>• {line}</li>
                 ))}
               </ul>
 
-              <h3 className="pt-2 font-titre text-2xl text-mousse">Dimensions</h3>
+              <h3 className="pt-2 font-titre text-2xl text-mousse">
+                Dimensions
+              </h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.dimensions.map((line) => (
                   <li key={line}>• {line}</li>
@@ -167,27 +196,50 @@ function App() {
 
         <section className="mx-auto grid max-w-6xl gap-6 px-4 pb-8 md:grid-cols-[1fr_1.2fr] md:px-8">
           <article className="overflow-hidden rounded-2xl border border-terre/40 bg-sable/95 shadow-warm">
-            <img src={toAssetUrl(selected.avant)} alt={`${selected.nom} avant transformation`} className="h-72 w-full object-cover" />
+            <img
+              src={toAssetUrl(selected.avant)}
+              alt={`${selected.nom} avant transformation`}
+              className="h-72 w-full object-cover"
+            />
             <div className="p-5">
-              <p className="text-xs uppercase tracking-[0.25em] text-terre">Avant transformation</p>
-              <p className="mt-3 text-sm/relaxed text-nuit/85">{selected.surMesure}</p>
+              <p className="text-xs uppercase tracking-[0.25em] text-terre">
+                Avant transformation
+              </p>
+              <p className="mt-3 text-sm/relaxed text-nuit/85">
+                {selected.surMesure}
+              </p>
             </div>
           </article>
 
-          <article id="contact" className="rounded-2xl border border-terre/40 bg-sable/95 p-6 shadow-warm md:p-8">
-            <h2 className="font-titre text-3xl text-mousse">{siteContent.contact.titre}</h2>
+          <article
+            id="contact"
+            className="rounded-2xl border border-terre/40 bg-sable/95 p-6 shadow-warm md:p-8"
+          >
+            <h2 className="font-titre text-3xl text-mousse">
+              {siteContent.contact.titre}
+            </h2>
             <p className="mt-4 text-nuit/85">{siteContent.contact.intro}</p>
             <div className="mt-5 space-y-2">
-              <a className="block text-xl font-semibold text-mousse hover:text-terre" href={`tel:${siteContent.contact.tel.replaceAll(" ", "")}`}>
+              <a
+                className="block text-xl font-semibold text-mousse hover:text-terre"
+                href={`tel:${siteContent.contact.tel.replaceAll(" ", "")}`}
+              >
                 {siteContent.contact.tel}
               </a>
-              <a className="block text-xl font-semibold text-mousse hover:text-terre" href={`mailto:${siteContent.contact.mail}`}>
+              <a
+                className="block text-xl font-semibold text-mousse hover:text-terre"
+                href={`mailto:${siteContent.contact.mail}`}
+              >
                 {siteContent.contact.mail}
               </a>
             </div>
             <div className="mt-7 border-t border-terre/35 pt-5">
-              <p className="font-titre text-2xl text-nuit">{siteContent.artisane.nom}</p>
-              <p className="uppercase tracking-[0.16em] text-nuit/70">{siteContent.artisane.role}</p>
+              <p className="font-titre text-2xl text-nuit">
+                {siteContent.artisane.nom}
+              </p>
+              <p className="uppercase tracking-[0.16em] text-nuit/70">
+                {siteContent.artisane.role}
+              </p>
               {siteContent.artisane.bio.map((line) => (
                 <p key={line} className="mt-3 text-sm/relaxed text-nuit/80">
                   {line}
