@@ -130,7 +130,7 @@ function App() {
                 <img
                   src={toAssetUrl(product.photos[0])}
                   alt={getPhotoAlt(product.id, 0, product.nom)}
-                  className="h-52 w-full object-cover"
+                  className="aspect-square w-full object-cover"
                 />
                 <div className="flex flex-1 flex-col p-4">
                   <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
@@ -156,14 +156,14 @@ function App() {
           <div className="grid gap-6 lg:grid-cols-2">
             <article className="overflow-hidden rounded-3xl border border-terre/40 bg-sable/95 shadow-warm">
               {isVideoActive ? (
-                <video controls className="h-[420px] w-full object-cover">
+                <video controls className="aspect-square w-full object-cover">
                   <source src={toAssetUrl(selected.video)} type="video/mp4" />
                 </video>
               ) : (
                 <img
                   src={toAssetUrl(selected.photos[imageIndex])}
                   alt={getPhotoAlt(selected.id, imageIndex, `${selected.nom} - visuel ${imageIndex + 1}`)}
-                  className="h-[420px] w-full object-cover"
+                  className="aspect-square w-full object-cover"
                 />
               )}
 
@@ -180,7 +180,7 @@ function App() {
                     <img
                       src={toAssetUrl(image)}
                       alt={getPhotoAlt(selected.id, idx, `${selected.nom} miniature ${idx + 1}`)}
-                      className="h-20 w-full object-cover"
+                      className="aspect-square w-full object-cover"
                     />
                   </button>
                 ))}
@@ -202,7 +202,7 @@ function App() {
                         selected.photos.length - 1,
                         `${selected.nom} miniature vidéo`
                       )}
-                      className="h-20 w-full object-cover"
+                      className="aspect-square w-full object-cover"
                     />
                     <span className="absolute inset-0 flex items-center justify-center bg-nuit/35 text-[10px] font-bold uppercase tracking-[0.2em] text-creme">
                       Vidéo
