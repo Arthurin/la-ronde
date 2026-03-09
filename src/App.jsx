@@ -280,32 +280,40 @@ function App() {
         <section className="mx-auto max-w-6xl px-4 pb-8 md:px-8">
           <article
             id="contact"
-            className="rounded-2xl border border-terre/40 bg-sable/95 p-6 shadow-warm md:p-8"
+            className="overflow-hidden rounded-2xl border border-terre/45 bg-sable/95 shadow-warm"
           >
-            <h2 className="font-titre text-3xl text-mousse">{siteContent.contact.titre}</h2>
-            <p className="mt-4 text-nuit/85">{siteContent.contact.intro}</p>
-            <div className="mt-5 space-y-2">
-              <a
-                className="block text-xl font-semibold text-mousse hover:text-terre"
-                href={`tel:${siteContent.contact.tel.replaceAll(" ", "")}`}
-              >
-                {siteContent.contact.tel}
-              </a>
-              <a
-                className="block text-xl font-semibold text-mousse hover:text-terre"
-                href={`mailto:${siteContent.contact.mail}`}
-              >
-                {siteContent.contact.mail}
-              </a>
+            <div className="border-b border-terre/45 bg-terre/25 px-6 py-3 md:px-8">
+              <h2 className="font-titre text-3xl text-mousse">{siteContent.contact.titre}</h2>
             </div>
-            <div className="mt-7 border-t border-terre/35 pt-5">
-              <p className="font-titre text-2xl text-nuit">{siteContent.artisane.nom}</p>
-              <p className="uppercase tracking-[0.16em] text-nuit/70">{siteContent.artisane.role}</p>
-              {siteContent.artisane.bio.map((line) => (
-                <p key={line} className="mt-3 text-sm/relaxed text-nuit/80">
-                  {line}
-                </p>
-              ))}
+            <div className="grid gap-6 p-6 md:grid-cols-[1.1fr_1fr] md:p-8">
+              <div>
+                <p className="text-sm/relaxed text-nuit/85">{siteContent.contact.intro}</p>
+                <div className="mt-5 space-y-3">
+                  <a
+                    className="flex items-center justify-between rounded-xl border border-terre/40 bg-creme/65 px-4 py-3 text-base font-semibold text-mousse transition hover:border-terre hover:bg-creme"
+                    href={`tel:${siteContent.contact.tel.replaceAll(" ", "")}`}
+                  >
+                    <span>Téléphone</span>
+                    <span>{siteContent.contact.tel}</span>
+                  </a>
+                  <a
+                    className="flex items-center justify-between rounded-xl border border-terre/40 bg-creme/65 px-4 py-3 text-base font-semibold text-mousse transition hover:border-terre hover:bg-creme"
+                    href={`mailto:${siteContent.contact.mail}`}
+                  >
+                    <span>Email</span>
+                    <span>{siteContent.contact.mail}</span>
+                  </a>
+                </div>
+              </div>
+              <div className="rounded-xl border border-terre/35 bg-creme/60 p-4">
+                <p className="font-titre text-2xl text-nuit">{siteContent.artisane.nom}</p>
+                <p className="uppercase tracking-[0.16em] text-nuit/70">{siteContent.artisane.role}</p>
+                {siteContent.artisane.bio.map((line) => (
+                  <p key={line} className="mt-3 text-sm/relaxed text-nuit/80">
+                    {line}
+                  </p>
+                ))}
+              </div>
             </div>
           </article>
         </section>
