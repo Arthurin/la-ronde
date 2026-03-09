@@ -9,6 +9,10 @@
   background: #126252;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: Manrope, sans-serif;
