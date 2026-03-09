@@ -70,13 +70,13 @@ function App() {
             <span className="h-7 w-1 rounded-full bg-terre" />
             Mes créations
           </h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
               <button
                 type="button"
                 key={product.id}
                 onClick={() => switchProduct(product.id)}
-                className={`group overflow-hidden rounded-2xl border bg-mousse/85 text-left shadow-warm transition ${
+                className={`group flex h-full flex-col overflow-hidden rounded-2xl border bg-mousse/85 text-left shadow-warm transition ${
                   selected.id === product.id
                     ? "border-terre"
                     : "border-terre/35 hover:border-terre"
@@ -87,10 +87,10 @@ function App() {
                   alt={getPhotoAlt(product.id, 0, product.nom)}
                   className="h-52 w-full object-cover"
                 />
-                <div className="p-4">
+                <div className="flex flex-1 flex-col p-4">
                   <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
-                  <p className="mt-2 text-sm text-creme/85">{product.description[0]}</p>
-                  <span className="mt-4 inline-block text-xs uppercase tracking-[0.2em] text-terre group-hover:text-creme">
+                  <p className="mt-2 min-h-[3rem] text-sm leading-6 text-creme/85">{product.description[0]}</p>
+                  <span className="mt-auto pt-4 text-xs uppercase tracking-[0.2em] text-terre group-hover:text-creme">
                     Voir la fiche
                   </span>
                 </div>
