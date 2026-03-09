@@ -264,7 +264,7 @@ function App() {
             </aside>
 
             <article className="flex min-h-[560px] flex-col items-center justify-center rounded-3xl p-4">
-              <div className="flex aspect-square w-full max-w-[450px] items-center justify-center overflow-hidden rounded-t-2xl border border-terre/35 bg-creme/10">
+              <div className="flex aspect-square w-full max-w-[450px] items-center justify-center overflow-hidden rounded-t-2xl">
                 <img
                   src={toAssetUrl(selected.avant)}
                   alt={`${selected.nom} avant transformation`}
