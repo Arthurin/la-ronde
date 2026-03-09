@@ -21,6 +21,8 @@ function App() {
   };
 
   const isVideoActive = selected.video && imageIndex === selected.photos.length;
+  const getPhotoAlt = (productId, index, fallback) =>
+    siteContent.photoDescriptions?.[productId]?.[index] ?? fallback;
 
   return (
     <div className="text-creme">
@@ -80,7 +82,11 @@ function App() {
                     : "border-terre/35 hover:border-terre"
                 }`}
               >
-                <img src={toAssetUrl(product.photos[0])} alt={product.nom} className="h-52 w-full object-cover" />
+                <img
+                  src={toAssetUrl(product.photos[0])}
+                  alt={getPhotoAlt(product.id, 0, product.nom)}
+                  className="h-52 w-full object-cover"
+                />
                 <div className="p-4">
                   <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
                   <p className="mt-2 text-sm text-creme/85">{product.description[0]}</p>
@@ -103,7 +109,7 @@ function App() {
               ) : (
                 <img
                   src={toAssetUrl(selected.photos[imageIndex])}
-                  alt={`${selected.nom} - visuel ${imageIndex + 1}`}
+                  alt={getPhotoAlt(selected.id, imageIndex, `${selected.nom} - visuel ${imageIndex + 1}`)}
                   className="h-[420px] w-full object-cover"
                 />
               )}
@@ -118,7 +124,11 @@ function App() {
                       idx === imageIndex ? "border-terre" : "border-terre/30"
                     }`}
                   >
-                    <img src={toAssetUrl(image)} alt={`${selected.nom} miniature ${idx + 1}`} className="h-20 w-full object-cover" />
+                    <img
+                      src={toAssetUrl(image)}
+                      alt={getPhotoAlt(selected.id, idx, `${selected.nom} miniature ${idx + 1}`)}
+                      className="h-20 w-full object-cover"
+                    />
                   </button>
                 ))}
 
@@ -134,7 +144,11 @@ function App() {
                   >
                     <img
                       src={toAssetUrl(selected.photos[selected.photos.length - 1])}
-                      alt={`${selected.nom} miniature vidéo`}
+                      alt={getPhotoAlt(
+                        selected.id,
+                        selected.photos.length - 1,
+                        `${selected.nom} miniature vidéo`
+                      )}
                       className="h-20 w-full object-cover"
                     />
                     <span className="absolute inset-0 flex items-center justify-center bg-nuit/35 text-[10px] font-bold uppercase tracking-[0.2em] text-creme">

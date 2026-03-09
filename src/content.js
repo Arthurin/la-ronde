@@ -6,6 +6,50 @@ export const siteContent = {
     "Bienvenue au cœur de la collection La rOnde, imaginée et réalisée artisanalement près de Rennes.",
     "Je vous propose du mobilier de qualité, alliant mes deux passions : le bois massif de seconde-main et les meubles des années 60 à 80."
   ],
+  photoDescriptions: {
+    "formitable": [
+      "TAM 1 FORMITABLE Juin 2024 -1",
+      "TAM 1 FORMITABLE Juin 2024-2",
+      "TAM 1 FORMITABLE Juin 2024-3",
+      "TAM 1 FORMITABLE Juin 2024-5",
+      "TAM 1 FORMITABLE Juin 2024-6",
+    ],
+    "ecoliere": [
+      "Console L'\u00e9coli\u00e8re LARGE",
+      "Console L'\u00e9coli\u00e8re COIN",
+      "Console L'\u00e9coli\u00e8re PIED",
+      "Console L'\u00e9coli\u00e8re DESSUS",
+      "Console L'\u00e9coli\u00e8re CONTEXTE",
+      "Console L'\u00e9coli\u00e8re ORDI",
+    ],
+    "tricoteuse": [
+      "Console La Tricoteuse Biais LARGE",
+      "Console La Tricoteuse PROFIL DESSUS",
+      "Console La Tricoteuse PLIEE",
+      "Console La Tricoteuse DETAILS PIED",
+      "Console La Tricoteuse CONTEXTE",
+      "Console La Tricoteuse DETAILS DESSUS ",
+      "Console La Tricoteuse PROFIL PIEDS",
+    ],
+    "vue-a-la-tele": [
+      "Desserte Vue \u00e0 la t\u00e9l\u00e9 PLANTE LARGE",
+      "Desserte Vue \u00e0 la t\u00e9l\u00e9 LARGE",
+      "Desserte Vue \u00e0 la t\u00e9l\u00e9 DESSUS",
+      "Desserte Vue \u00e0 la t\u00e9l\u00e9 CONTEXTE",
+    ],
+    "chaises-formitables": [
+      "Chaise LARGE plante",
+      "Chaise  PROCHE",
+      "Chaise D\u00e9tails ARRIERE",
+      "Chaise ASSISE",
+    ],
+    "tabourets-formitables": [
+      "Tabouret LARGE",
+      "Tabouret DETAIL",
+      "Tabourets PAIRE",
+      "Tabourets PILE",
+    ]
+  },
   contact: {
     titre: "CONTACT",
     intro: "Pour toutes demandes d'informations, de devis ou de partenariats :",
@@ -64,11 +108,11 @@ export const products = [
     tarifs: ["Tarif TTC : 680€*", "* Hors livraison."],
     surMesure: baseSurMesure,
     photos: [
-      "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024 -1.jpg",
-      "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024-2.jpg",
-      "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024-3.jpg",
-      "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024-5.jpg",
-      "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024-6.jpg"
+      "photos-compressed/1.1-TAM 1 FORMITABLE Juin 2024 -1.jpg",
+      "photos-compressed/1.2-TAM 1 FORMITABLE Juin 2024-2.jpg",
+      "photos-compressed/1.3-TAM 1 FORMITABLE Juin 2024-3.jpg",
+      "photos-compressed/1.4-TAM 1 FORMITABLE Juin 2024-5.jpg",
+      "photos-compressed/1.5-TAM 1 FORMITABLE Juin 2024-6.jpg"
     ],
     video: "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024-Vidéo.mp4",
     avant: "photos/Photos séparées avant transformation/AVANT Formitable 1.jpg"
@@ -98,12 +142,12 @@ export const products = [
     tarifs: ["Tarif TTC : 400€*", "* Hors livraison."],
     surMesure: baseSurMesure,
     photos: [
-      "photos/Console l'Ecolière/1-Console L'écolière LARGE.JPG",
-      "photos/Console l'Ecolière/2-Console L'écolière COIN.JPG",
-      "photos/Console l'Ecolière/3-Console L'écolière PIED.JPG",
-      "photos/Console l'Ecolière/4-Console L'écolière DESSUS.JPG",
-      "photos/Console l'Ecolière/5-Console L'écolière CONTEXTE.JPG",
-      "photos/Console l'Ecolière/6-Console L'écolière ORDI.JPG"
+      "photos-compressed/2.1-Console L'\u00e9coli\u00e8re LARGE.jpg",
+      "photos-compressed/2.2-Console L'\u00e9coli\u00e8re COIN.jpg",
+      "photos-compressed/2.3-Console L'\u00e9coli\u00e8re PIED.jpg",
+      "photos-compressed/2.4-Console L'\u00e9coli\u00e8re DESSUS.jpg",
+      "photos-compressed/2.5-Console L'\u00e9coli\u00e8re CONTEXTE.jpg",
+      "photos-compressed/2.6-Console L'\u00e9coli\u00e8re ORDI.jpg"
     ],
     avant: "photos/Photos séparées avant transformation/AVANT Console l'Ecolière.png"
   },
@@ -132,13 +176,13 @@ export const products = [
     tarifs: ["Tarif TTC : 420€*", "* Hors livraison."],
     surMesure: baseSurMesure,
     photos: [
-      "photos/Console la tricoteuse/1-Console La Tricoteuse Biais LARGE.JPG",
-      "photos/Console la tricoteuse/2-Console La Tricoteuse PROFIL DESSUS.JPG",
-      "photos/Console la tricoteuse/3-Console La Tricoteuse PLIEE.JPG",
-      "photos/Console la tricoteuse/4-Console La Tricoteuse DETAILS PIED.JPG",
-      "photos/Console la tricoteuse/5-Console La Tricoteuse CONTEXTE.JPG",
-      "photos/Console la tricoteuse/6-Console La Tricoteuse DETAILS DESSUS .JPG",
-      "photos/Console la tricoteuse/7-Console La Tricoteuse PROFIL PIEDS.JPG"
+      "photos-compressed/3.1-Console La Tricoteuse Biais LARGE.jpg",
+      "photos-compressed/3.2-Console La Tricoteuse PROFIL DESSUS.jpg",
+      "photos-compressed/3.3-Console La Tricoteuse PLIEE.jpg",
+      "photos-compressed/3.4-Console La Tricoteuse DETAILS PIED.jpg",
+      "photos-compressed/3.5-Console La Tricoteuse CONTEXTE.jpg",
+      "photos-compressed/3.6-Console La Tricoteuse DETAILS DESSUS .jpg",
+      "photos-compressed/3.7-Console La Tricoteuse PROFIL PIEDS.jpg"
     ],
     avant: "photos/Photos séparées avant transformation/AVANT Console La Tricoteuse.png"
   },
@@ -166,10 +210,10 @@ export const products = [
     tarifs: ["Tarif TTC : 200€*", "* Hors livraison."],
     surMesure: baseSurMesure,
     photos: [
-      "photos/Desserte Vue à la télé/1-Desserte Vue à la télé PLANTE LARGE.JPG",
-      "photos/Desserte Vue à la télé/2-Desserte Vue à la télé LARGE.JPG",
-      "photos/Desserte Vue à la télé/3-Desserte Vue à la télé DESSUS.JPG",
-      "photos/Desserte Vue à la télé/4-Desserte Vue à la télé CONTEXTE.JPG"
+      "photos-compressed/4.1-Desserte Vue \u00e0 la t\u00e9l\u00e9 PLANTE LARGE.jpg",
+      "photos-compressed/4.2-Desserte Vue \u00e0 la t\u00e9l\u00e9 LARGE.jpg",
+      "photos-compressed/4.3-Desserte Vue \u00e0 la t\u00e9l\u00e9 DESSUS.jpg",
+      "photos-compressed/4.4-Desserte Vue \u00e0 la t\u00e9l\u00e9 CONTEXTE.jpg"
     ],
     avant: "photos/Photos séparées avant transformation/AVANT Desserte Vue à la tv.png"
   },
@@ -206,10 +250,10 @@ export const products = [
     surMesure:
       "Vous avez les mêmes et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de vos propres meubles et leur donner une nouvelle vie. Devis sur demande (photos et dimensions). Contactez-moi si vous êtes intéressé·e.",
     photos: [
-      "photos/chaises FORMITABLES/1-Chaise LARGE plante.JPG",
-      "photos/chaises FORMITABLES/2-Chaise  PROCHE.JPG",
-      "photos/chaises FORMITABLES/3-Chaise Détails ARRIERE.JPG",
-      "photos/chaises FORMITABLES/4-Chaise ASSISE.JPG"
+      "photos-compressed/5.1-Chaise LARGE plante.jpg",
+      "photos-compressed/5.2-Chaise  PROCHE.jpg",
+      "photos-compressed/5.3-Chaise D\u00e9tails ARRIERE.jpg",
+      "photos-compressed/5.4-Chaise ASSISE.jpg"
     ],
     avant: "photos/Photos séparées avant transformation/AVANT chaise formitable.png"
   },
@@ -249,10 +293,10 @@ export const products = [
     surMesure:
       "Vous avez les mêmes et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de vos propres meubles et leur donner une nouvelle vie. Devis sur demande (photos et dimensions). Contactez-moi si vous êtes intéressé·e.",
     photos: [
-      "photos/tabourets FORMITABLES/1-Tabouret LARGE.JPG",
-      "photos/tabourets FORMITABLES/2-Tabouret DETAIL.JPG",
-      "photos/tabourets FORMITABLES/3-Tabourets PAIRE.JPG",
-      "photos/tabourets FORMITABLES/4-Tabourets PILE.JPG"
+      "photos-compressed/6.1-Tabouret LARGE.jpg",
+      "photos-compressed/6.2-Tabouret DETAIL.jpg",
+      "photos-compressed/6.3-Tabourets PAIRE.jpg",
+      "photos-compressed/6.4-Tabourets PILE.jpg"
     ],
     avant: "photos/Photos séparées avant transformation/AVANT tabouret Formitable.png"
   }
