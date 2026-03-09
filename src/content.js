@@ -76,7 +76,7 @@ export const siteContent = {
 };
 
 const baseSurMesure =
-  "Vous avez le même meuble et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de votre propre meuble et lui donner une nouvelle vie. Devis sur demande (photos et dimensions). Contactez-moi si vous êtes intéressé·e.";
+  "Vous avez le même meuble et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de votre propre meuble et lui donner une nouvelle vie. Devis sur demande (photos et dimensions).";
 
 export const products = [
   {
@@ -248,7 +248,7 @@ export const products = [
       "* Hors livraison."
     ],
     surMesure:
-      "Vous avez les mêmes et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de vos propres meubles et leur donner une nouvelle vie. Devis sur demande (photos et dimensions). Contactez-moi si vous êtes intéressé·e.",
+      "Vous avez les mêmes et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de vos propres meubles et leur donner une nouvelle vie. Devis sur demande (photos et dimensions).",
     photos: [
       "photos-compressed/5.1-Chaise LARGE plante.jpg",
       "photos-compressed/5.2-Chaise  PROCHE.jpg",
@@ -291,7 +291,7 @@ export const products = [
       "* Hors livraison."
     ],
     surMesure:
-      "Vous avez les mêmes et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de vos propres meubles et leur donner une nouvelle vie. Devis sur demande (photos et dimensions). Contactez-moi si vous êtes intéressé·e.",
+      "Vous avez les mêmes et vous y attachez une valeur sentimentale (souvenirs, héritage familial...) ? Je peux travailler à partir de vos propres meubles et leur donner une nouvelle vie. Devis sur demande (photos et dimensions).",
     photos: [
       "photos-compressed/6.1-Tabouret LARGE.jpg",
       "photos-compressed/6.2-Tabouret DETAIL.jpg",

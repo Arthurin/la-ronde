@@ -70,11 +70,13 @@ function App() {
   }, []);
 
   return (
-    <div className="text-creme">
+    <div id="top" className="text-creme">
       <header className="sticky top-0 z-50 border-b border-terre/45 bg-mousse/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-8">
           <div>
-            <p className="font-titre text-2xl font-bold text-creme">{siteContent.nom}</p>
+            <a href="#top" className="font-titre text-2xl font-bold text-creme hover:text-terre">
+              {siteContent.nom}
+            </a>
             <p className="text-xs uppercase tracking-[0.24em] text-terre">{siteContent.accroche}</p>
           </div>
           <a
