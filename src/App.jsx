@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { products, siteContent } from "./content";
 
 const toAssetUrl = (path) => `/${encodeURI(path)}`;
@@ -6,6 +6,9 @@ const toAssetUrl = (path) => `/${encodeURI(path)}`;
 function App() {
   const [selectedId, setSelectedId] = useState(products[0].id);
   const [imageIndex, setImageIndex] = useState(0);
+  const [maxDescriptionLines, setMaxDescriptionLines] = useState(1);
+  const descriptionRefs = useRef([]);
+  const creationsGridRef = useRef(null);
 
   const selected = useMemo(
     () => products.find((p) => p.id === selectedId) ?? products[0],
@@ -23,6 +26,48 @@ function App() {
   const isVideoActive = selected.video && imageIndex === selected.photos.length;
   const getPhotoAlt = (productId, index, fallback) =>
     siteContent.photoDescriptions?.[productId]?.[index] ?? fallback;
+
+  useEffect(() => {
+    const measure = () => {
+      let maxLines = 1;
+
+      for (const el of descriptionRefs.current) {
+        if (!el) {
+          continue;
+        }
+
+        const previousMinHeight = el.style.minHeight;
+        el.style.minHeight = "0px";
+
+        const lineHeight = parseFloat(getComputedStyle(el).lineHeight);
+        if (lineHeight > 0) {
+          const lines = Math.max(1, Math.ceil(el.scrollHeight / lineHeight));
+          maxLines = Math.max(maxLines, lines);
+        }
+
+        el.style.minHeight = previousMinHeight;
+      }
+
+      setMaxDescriptionLines(maxLines);
+    };
+
+    const raf = requestAnimationFrame(measure);
+
+    const grid = creationsGridRef.current;
+    if (!grid) {
+      return () => cancelAnimationFrame(raf);
+    }
+
+    const observer = new ResizeObserver(() => {
+      requestAnimationFrame(measure);
+    });
+    observer.observe(grid);
+
+    return () => {
+      cancelAnimationFrame(raf);
+      observer.disconnect();
+    };
+  }, []);
 
   return (
     <div className="text-creme">
@@ -70,8 +115,8 @@ function App() {
             <span className="h-7 w-1 rounded-full bg-terre" />
             Mes créations
           </h2>
-          <div className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((product) => (
+          <div ref={creationsGridRef} className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {products.map((product, productIndex) => (
               <button
                 type="button"
                 key={product.id}
@@ -89,7 +134,15 @@ function App() {
                 />
                 <div className="flex flex-1 flex-col p-4">
                   <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
-                  <p className="mt-2 min-h-[3rem] text-sm leading-6 text-creme/85">{product.description[0]}</p>
+                  <p
+                    ref={(el) => {
+                      descriptionRefs.current[productIndex] = el;
+                    }}
+                    className="mt-2 text-sm leading-6 text-creme/85"
+                    style={{ minHeight: `calc(${maxDescriptionLines} * 1.5rem)` }}
+                  >
+                    {product.description[0]}
+                  </p>
                   <span className="mt-auto pt-4 text-xs uppercase tracking-[0.2em] text-terre group-hover:text-creme">
                     Voir la fiche
                   </span>
