@@ -223,7 +223,10 @@ function App() {
               <h3 className="pt-2 font-titre text-2xl text-mousse">Du bois recyclé</h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.bois.map((line) => (
-                  <li key={line}>• {line}</li>
+                  <li key={line} className="flex items-start gap-3">
+                    <span className="mt-1 block h-4 w-[3px] shrink-0 rounded-full bg-terre" aria-hidden="true" />
+                    <span>{line}</span>
+                  </li>
                 ))}
               </ul>
             </aside>
@@ -232,21 +235,30 @@ function App() {
               <h3 className="font-titre text-2xl text-mousse">Une seconde vie pour les piétements</h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.pietement.map((line) => (
-                  <li key={line}>• {line}</li>
+                  <li key={line} className="flex items-start gap-3">
+                    <span className="mt-1 block h-4 w-[3px] shrink-0 rounded-full bg-terre" aria-hidden="true" />
+                    <span>{line}</span>
+                  </li>
                 ))}
               </ul>
 
               <h3 className="pt-2 font-titre text-2xl text-mousse">Dimensions</h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.dimensions.map((line) => (
-                  <li key={line}>• {line}</li>
+                  <li key={line} className="flex items-start gap-3">
+                    <span className="mt-1 block h-4 w-[3px] shrink-0 rounded-full bg-terre" aria-hidden="true" />
+                    <span>{line}</span>
+                  </li>
                 ))}
               </ul>
 
               <h3 className="pt-2 font-titre text-2xl text-mousse">Tarifs</h3>
               <ul className="space-y-2 text-sm/relaxed text-nuit/85">
                 {selected.tarifs.map((line) => (
-                  <li key={line}>• {line}</li>
+                  <li key={line} className="flex items-start gap-3">
+                    <span className="mt-1 block h-4 w-[3px] shrink-0 rounded-full bg-terre" aria-hidden="true" />
+                    <span>{line}</span>
+                  </li>
                 ))}
               </ul>
             </aside>
