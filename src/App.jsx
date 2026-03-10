@@ -336,24 +336,23 @@ function App() {
               <li key={line}>{line}</li>
             ))}
           </ul>
-          <a
-            href="/privacy.html"
-            className="mt-4 inline-block text-sm text-terre hover:underline"
-          >
-            Politique de confidentialité
-          </a>
-          <p className="mt-3 text-sm text-creme/90">
-            Site réalisé par{" "}
-            <a
-              className="font-semibold text-terre hover:underline"
-              href="https://github.com/Arthurin"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Rouge gorge
+          <div className="mt-4 grid gap-2 text-sm text-creme/90 md:grid-cols-2">
+            <a href="/privacy.html" className="text-terre hover:underline">
+              Politique de confidentialité
             </a>
-            .
-          </p>
+            <p>
+              Site réalisé par{" "}
+              <a
+                className="font-semibold text-terre hover:underline"
+                href="https://github.com/Arthurin"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Rouge gorge
+              </a>
+              .
+            </p>
+          </div>
         </div>
       </footer>
     </div>
@@ -361,3 +360,4 @@ function App() {
 }
 
 export default App;
+

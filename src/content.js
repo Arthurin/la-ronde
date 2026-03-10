@@ -1,4 +1,4 @@
-export const siteContent = {
+﻿export const siteContent = {
   nom: "La rOnde",
   url: "la-ronde-par-meublez-main.fr",
   accroche: "Créations pour arrondir les angles",
@@ -73,7 +73,33 @@ export const siteContent = {
     "Code NAF/APE : 31.09B",
     "Responsable de la publication : Camille Serrazin",
     "Crédit photos : Lara Laigneau, Camille Serrazin"
-  ]
+  ],
+  privacy: {
+    titre: "Politique de confidentialité",
+    intro:
+      "Ce site vitrine ne collecte pas de données via formulaire, ne dépose aucun cookie de suivi et n’utilise aucun outil d’analytics.",
+    sections: [
+      {
+        titre: "Responsable du traitement",
+        texte: "Camille Serrazin – Meublez Main."
+      },
+      {
+        titre: "Données collectées",
+        texte:
+          "Uniquement celles fournies volontairement par l’utilisateur lors d’un contact direct."
+      },
+      {
+        titre: "Durée de conservation",
+        texte:
+          "Les échanges sont conservés le temps nécessaire au traitement de la demande."
+      },
+      {
+        titre: "Droits",
+        texte:
+          "Vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à meublezmain@gmail.com."
+      }
+    ]
+  }
 };
 
 const baseSurMesure =
