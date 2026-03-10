@@ -273,12 +273,8 @@ function App() {
                   className="max-h-full max-w-full object-contain"
                 />
               </div>
-              <div className="mt-[10px] w-full max-w-[450px] rounded-b-2xl border border-terre/45 bg-sable/95 p-5 shadow-warm">
-                <p className="inline-flex items-center gap-2 font-titre text-lg text-mousse">
-                  <span className="block h-5 w-[3px] rounded-full bg-terre" aria-hidden="true" />
-                  Avant transformation
-                </p>
-                <p className="mt-3 text-sm/relaxed text-nuit/85">{selected.surMesure}</p>
+              <div className="mt-[10px] w-full max-w-[450px] rounded-2xl border border-terre/45 bg-sable/95 p-3 shadow-warm">
+                <p className="text-sm/relaxed text-nuit/85">{selected.surMesure}</p>
               </div>
             </article>
           </div>
