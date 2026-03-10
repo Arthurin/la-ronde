@@ -273,7 +273,7 @@ function App() {
                   className="max-h-full max-w-full object-contain"
                 />
               </div>
-              <div className="mt-[10px] w-full max-w-[450px] rounded-2xl border border-terre/45 bg-sable/95 p-3 shadow-warm">
+              <div className="w-full max-w-[450px] rounded-2xl border border-terre/45 bg-sable/95 p-3 shadow-warm">
                 <p className="text-sm/relaxed text-nuit/85">{selected.surMesure}</p>
               </div>
             </article>
