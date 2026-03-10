@@ -337,6 +337,18 @@ function App() {
               <li key={line}>{line}</li>
             ))}
           </ul>
+          <p className="mt-3 text-sm text-creme/90">
+            Site réalisé par{" "}
+            <a
+              className="font-semibold text-terre hover:underline"
+              href="https://github.com/Arthurin"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Rouge gorge
+            </a>
+            .
+          </p>
         </div>
       </footer>
     </div>

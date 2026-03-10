@@ -66,6 +66,7 @@ export const siteContent = {
   },
   legal: [
     "Propriétaire/Éditeur du site : Meublez Main / Camille Serrazin",
+    "Hébergeur : Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA",
     "Siège social : Le Grand long pré, 35150 BRIE",
     "07 56 93 88 92 - meublezmain@gmail.com",
     "SIRET : 85042888900024",
