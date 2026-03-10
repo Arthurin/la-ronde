@@ -328,7 +328,6 @@ function App() {
           </article>
         </section>
       </main>
-
       <footer className="mt-8 border-t border-terre/40 bg-mousse/85">
         <div className="mx-auto max-w-6xl px-4 py-7 md:px-8">
           <h2 className="font-titre text-2xl text-terre">Mentions légales</h2>
@@ -337,6 +336,12 @@ function App() {
               <li key={line}>{line}</li>
             ))}
           </ul>
+          <a
+            href="/privacy.html"
+            className="mt-4 inline-block text-sm text-terre hover:underline"
+          >
+            Politique de confidentialité
+          </a>
           <p className="mt-3 text-sm text-creme/90">
             Site réalisé par{" "}
             <a
