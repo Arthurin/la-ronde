@@ -133,6 +133,8 @@ function App() {
                   src={toAssetUrl(product.photos[0])}
                   alt={getPhotoAlt(product.id, 0, product.nom)}
                   className="aspect-square w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="flex flex-1 flex-col p-4">
                   <h3 className="font-titre text-xl text-creme">{product.nom}</h3>
@@ -166,6 +168,7 @@ function App() {
                   src={toAssetUrl(selected.photos[imageIndex])}
                   alt={getPhotoAlt(selected.id, imageIndex, `${selected.nom} - visuel ${imageIndex + 1}`)}
                   className="aspect-square w-full object-cover"
+                  decoding="async"
                 />
               )}
 
@@ -183,6 +186,8 @@ function App() {
                       src={toAssetUrl(image)}
                       alt={getPhotoAlt(selected.id, idx, `${selected.nom} miniature ${idx + 1}`)}
                       className="aspect-square w-full object-cover"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </button>
                 ))}
@@ -205,6 +210,8 @@ function App() {
                         `${selected.nom} miniature vidéo`
                       )}
                       className="aspect-square w-full object-cover"
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span className="absolute inset-0 flex items-center justify-center bg-nuit/35 text-[10px] font-bold uppercase tracking-[0.2em] text-creme">
                       Vidéo
