@@ -142,7 +142,7 @@ export const products = [
       "photos-compressed/1.5-TAM 1 FORMITABLE Juin 2024-6.jpg"
     ],
     video: "photos/table à manger 1 FORMITABLE Juin 2024/TAM 1 FORMITABLE Juin 2024-Vidéo.mp4",
-    avant: "photos/Photos séparées avant transformation/AVANT Formitable 1.jpg"
+    avant: "photos/Photos séparées avant transformation/AVANT Formitable 1.png"
   },
   {
     id: "ecoliere",
